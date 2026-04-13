@@ -1,4 +1,4 @@
-// Level 2 - Program 2
+package org.example;// Level 2 - Program 2
 // Write a program that takes the base and height in cm to find the
 // area of a triangle in square inches and square centimeters.
 //

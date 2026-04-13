@@ -1,4 +1,4 @@
-// Sample Program 1
+package org.samples;// Sample Program 1
 // Write a program to display Sam with Roll Number 1, Percent Marks 99.99,
 // and the result 'P' indicates Pass('P') or Fail ('F').
 

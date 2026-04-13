@@ -1,4 +1,4 @@
-// Level 2 - Program 4
+package org.example;// Level 2 - Program 4
 // Write a program to find the distance in yards and miles
 // for the distance provided by the user in feet.
 //

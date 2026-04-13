@@ -1,4 +1,4 @@
-// Level 2 - Program 3
+package org.example;// Level 2 - Program 3
 // Write a program to find the side of the square whose perimeter
 // you read from the user.
 //

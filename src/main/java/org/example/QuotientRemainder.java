@@ -1,4 +1,4 @@
-// Level 2 - Program 6
+package org.example;// Level 2 - Program 6
 // Write a program to take 2 numbers and print their quotient and remainder.
 //
 // Hint => Use division operator (/) for quotient and moduli operator (%) for remainder

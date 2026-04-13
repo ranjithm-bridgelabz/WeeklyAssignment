@@ -1,4 +1,4 @@
-// Level 2 - Program 8
+package org.example;// Level 2 - Program 8
 // Write the DoubleOpt program by taking double values and doing the same
 // operations as IntOperation: a + b*c, a*b + c, c + a/b, and a%b + c.
 //

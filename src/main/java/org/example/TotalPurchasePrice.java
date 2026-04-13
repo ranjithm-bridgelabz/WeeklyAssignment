@@ -1,4 +1,4 @@
-// Level 2 - Program 5
+package org.example;// Level 2 - Program 5
 // Write a program to input the unit price of an item and the quantity
 // to be bought. Then, calculate the total price.
 //

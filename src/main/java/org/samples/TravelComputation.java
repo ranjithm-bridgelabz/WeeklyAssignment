@@ -1,4 +1,4 @@
-// Sample Program 2
+package org.samples;// Sample Program 2
 // Eric Travels from Chennai to Bangalore via Vellore.
 // From Chennai to Vellore distance is 156.6 km and the time taken is 4 Hours 4 Mins
 // and from Vellore to Bangalore is 211.8 km and will take 4 Hours 25 Mins.

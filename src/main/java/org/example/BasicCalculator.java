@@ -1,4 +1,4 @@
-// Level 2 - Program 1
+package org.example;// Level 2 - Program 1
 // Write a program to create a basic calculator for addition, subtraction,
 // multiplication, and division. The program should ask for two numbers
 // (floating point) and perform all the operations.
